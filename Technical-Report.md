@@ -1,5 +1,5 @@
 # Vision
-The Cassette Player is a music player designed to mimic the cassette player experience. The player is implemented using a cassette image. With a file exchanging function to represent the cassette exchanging experience in real life. The project is divided into three components: Music Player, HTTP server and UI. Since mp3 file sharing is considered an immoral action, it is then changed to Black Market. And since no Black Market is running under daylight, another layout of entering ticket is added to allow the other side entering the file exchange function. 
+The Cassette Player is a music player designed to mimic the cassette player experience back in our parent's times. The player is implemented using a cassette image. With a file exchanging function to represent the cassette exchanging experience in real life. The project is divided into three components: Music Player, HTTP server and UI. Since mp3 file sharing is considered an immoral action, we have to switch the file exchange into "Black Market" exchanging system. And since no Black Market is running under daylight, another layout of the ticket is added to allow the others to enter the "Black Market". 
 
 # Components
 ## music player
@@ -7,18 +7,18 @@ The Cassette Player is a music player designed to mimic the cassette player expe
 >* The music player uses the built-in media player. It provides functions like playing, pausing, previous and next. It is registered as Service so the music can be played in the background. The services are initialized with the location of files. The player will be reset each time when switching songs. 
 
 ## HTTP server
->* The file exchange component in the application is implemented in HTTP server. The HTTP server is implemented using the NanoHTTPD modules. The specific response method is implemented according to the examples online. 
+>* The file exchange function in the application is implemented through an HTTP server running on the cellphone. For the HTTP server implementation, NanoHTTPD module was integrated into the application.
 
 ## UI
 >* The User Interface uses a FrameLayout to contains the Cassettes Image as Background and other LinearLayout on top of it, The Linear layout contains all buttons, includes the play/pause button, next track, previous track. Another button will lead the user to the black corner placed on the top right corner. 
 
 # UI design
 ## Theme
-The theme is originally coming from a character of a game and intended to use hip-hop style. But as the elements from another game are added, the style of the application was turned into cyberpunk which is not expected.
+We used a colour theme originally coming from a character of a game and was intended to use hip-hop style. But as the elements from another game are added, the style of the application was turned into cyberpunk which is not expected. But in the end, we found this style perfectly fit into our application. 
 ## Player UI
 The UI of the music player is taken from an existing application and only photoshopped into the theme that in our mind since there is no Visual Designer in the team. 
 ## Ticket
-The ticket used ideas from a game. The barcode is added to encode the team's signature. 
+We mimicked the layout of the ticket from a game. The Barcode was implemented using another module ZXing. Easter Egg: Scan the barcode, we encoded some information in them. 
 
 # UML
 ![UML](https://github.com/yuae3604/cassette-player/blob/master/presentation/UML.png)

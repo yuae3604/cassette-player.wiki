@@ -2,7 +2,7 @@
 
 ## Ticket to Black Market
 
-After pressing the Black Market icon in the music player. The application will print out a ticket to enter the Black Market. There will be two ways of entering the Black Market.
+After pressing the Black Market icon on the cassette. The application will print out a ticket to enter the Black Market. There will be two ways of entering the Black Market.
 
 <img src="https://github.com/yuae3604/cassette-player/blob/master/presentation/ticket.png" width="248" height="396">
 
@@ -10,15 +10,15 @@ After pressing the Black Market icon in the music player. The application will p
 The first way to enter the Black Market will be scanning the QR code on the ticket to enter. Take your phone out and scan the QR code you will be prompt to link the Black Market instantly.
 
 ### Type the address
-The second(boring) way to enter the Black Market will be entering the address in the browser. Just like entering all the other website, enter the address displayed on the ticket, you can now access the Black Market.
+The second(boring) way to enter the Black Market will be manually typing the address in the browser. Just like typing all the other website, enter the address displayed on the ticket, you can now access the Black Market.
 
 ## Black Market
-Here's the actual interface of the Black Market. You can buy a new cassette or sell your old cassette. Unfortunately, the interface of the Buying and Selling is still in development so please forgive the ugliness now.
+Here's the actual interface of the Black Market. You can buy a new cassette or sell your old cassette. Unfortunately, the interface of the Buying and Selling is still in development so please forgive the primitive now.
 
 ![blackmarket(Web)](https://github.com/yuae3604/cassette-player/blob/master/presentation/blackmarket.png)
 
 ### Sell your cassette
-Here you can sell your old cassette, just click upload and submit and that's it.
+Here you can sell your old cassette, just click upload and submit your cassette and that's it.
 
 <img src="https://github.com/yuae3604/cassette-player/blob/master/presentation/upload.jpeg" width="200" height="250">
 

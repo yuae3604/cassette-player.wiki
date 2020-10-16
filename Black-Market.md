@@ -14,12 +14,15 @@ The second(boring) way to enter the Black Market will be entering the address in
 
 ## Black Market
 Here's the actual interface of the Black Market. You can buy a new cassette or sell your old cassette. Unfortunately, the interface of the Buying and Selling is still in development so please forgive the ugliness now.
-![blackmarket(Web)](https://github.com/UPEI-Android-2018/group-projects-2019-yong-ye-qu/blob/master/presentation/blackmarket.png)
+
+![blackmarket(Web)](https://github.com/yuae3604/cassette-player/blob/master/presentation/blackmarket.png)
 
 ### Sell your cassette
 Here you can sell your old cassette, just click upload and submit and that's it.
+
 <img src="https://github.com/yuae3604/cassette-player/blob/master/presentation/upload.jpeg" width="200" height="250">
 
 ### Buy new cassette
 Here you can buy all the cassette in the market. Just press any cassette you like and enjoy it. (It's free!)
+
 <img src="https://github.com/yuae3604/cassette-player/blob/master/presentation/download.jpeg" width="200" height="250">

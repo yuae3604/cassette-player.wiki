@@ -11,8 +11,8 @@ There are three types of buttons lied in this view.
 The Previous and Next button is implemented by this icon.<br>
 <img src="https://github.com/yuae3604/cassette-player/blob/master/GroupProject/app/src/main/res/drawable/scroll.png" width="100" height="100"><br>
 By pressing the left icon, you will go to the previous song.
-Similarly, by pressing the right icon it will start playing the next song.<br>
-**When a song finished, you have to manually switch to next song.**
+Intuitively, by pressing the right icon it will start playing the next song.<br>
+**When a song finished, you have to manually switch to the next song, just like switching cassette.**
 
 ## Play/Pause
 The Play/Pause is enabled by this area on the screen.<br>

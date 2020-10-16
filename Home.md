@@ -3,7 +3,7 @@ Thanks for using Cassette Player.
 Here you will have a guide through the whole application.
 # Content
 1. [Before Use](https://github.com/yuae3604/cassette-player/wiki/Before-Use)
-2. [Instruction](https://github.com/yuae3604/cassette-player/wiki/Instruction)<br>
+2. [User Manual](https://github.com/yuae3604/cassette-player/wiki/User-Manual)<br>
  2.1 [Music player page](https://github.com/yuae3604/cassette-player/wiki/Music-player-page)<br>
  2.2 [Black Market](https://github.com/yuae3604/cassette-player/wiki/Black-Market)
 3. [Technical Report](https://github.com/yuae3604/cassette-player/wiki/Technical-Report)

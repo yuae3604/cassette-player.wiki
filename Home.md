@@ -9,4 +9,4 @@ Here you will have a guide through the whole application.
 3. [Technical Report](https://github.com/yuae3604/cassette-player/wiki/Technical-Report)
 3. [Current Issues](https://github.com/yuae3604/cassette-player/wiki/Current-Issues)
 4. [Contributions](https://github.com/yuae3604/cassette-player/wiki/Contributions)
-5. [Presentation](https://github.com/yuae3604/cassette-player/wiki/Presentation)
+5. [Presentation](https://github.com/yuae3604/cassette-player/wiki/Final-Presentation)
